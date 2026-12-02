@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Horário de início -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Começar às"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnInicio"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="08:00"
+            android:textSize="28sp" />
+
+        <!-- Horário de término -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Parar às"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnFim"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="12:00"
+            android:textSize="28sp" />
+
+        <!-- Intervalo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Intervalo"
+            android:textSize="14sp" />
+
+        <RadioGroup
+            android:id="@+id/grupoIntervalo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbAlt3020"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Alternado: 30 min, 20 min, 30 min…" />
+
+            <RadioButton
+                android:id="@+id/rbAlt2030"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alternado: 20 min, 30 min, 20 min…" />
+
+            <RadioButton
+                android:id="@+id/rb30"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A cada 30 min" />
+
+            <RadioButton
+                android:id="@+id/rb20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A cada 20 min" />
+        </RadioGroup>
+
+        <!-- Prévia -->
+        <TextView
+            android:id="@+id/txtPrevia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F2F2F2"
+            android:padding="12dp"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnCriar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2E7D32"
+            android:text="Criar alarmes no Relógio"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnCancelar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#C62828"
+            android:text="Cancelar alarmes criados"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnAbrirRelogio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Abrir Relógio da Xiaomi" />
+
+        <!-- Alarmes atualmente registrados pelo app -->
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

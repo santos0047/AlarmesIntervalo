@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ninenity.alarmesintervalo'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ninenity.alarmesintervalo'
+        minSdk 23          // Redmi 9 roda Android 10/11 (MIUI 12)
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Assina com a chave de debug para facilitar a instalação direta no celular
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+// Sem dependências externas: usa só a API padrão do Android.
